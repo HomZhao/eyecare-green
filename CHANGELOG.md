@@ -2,7 +2,6 @@
 
 ## 1.0.1 - 2026-12-26
 
-- 补齐 Marketplace 发布资料：`LICENSE`、`CHANGELOG`、`repository` / `homepage` / `bugs`、`galleryBanner` 与中英双语描述。
 - 使用官方 `vsce` 标准打包，图标、许可证与变更日志随扩展包发布。
 - 主题配色与 1.0.0 相同。
 

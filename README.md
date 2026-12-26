@@ -97,13 +97,3 @@ npx @vscode/vsce package
 
 扩展图标由 `logo.png` 生成：`images/icon.png`（128×128，深绿 `#0B6E4F` 圆角底 + 原 logo 的浅绿 `#C7EDCC` 字样）。
 
-## 发布到 Marketplace
-
-需要先在 <https://marketplace.visualstudio.com/manage> 创建 publisher `honhsi`，并在 Azure DevOps 生成带 **Marketplace (Manage)** 权限的 PAT。
-
-```powershell
-npx @vscode/vsce login honhsi   # 粘贴 PAT
-npx @vscode/vsce publish        # 使用 package.json 里的版本号发布
-```
-
-发布前请确认 `package.json` 里的 `repository` / `homepage` / `bugs` 指向你实际的 Git 仓库地址；每次重新发布需要递增 `version`。
