@@ -1,0 +1,12 @@
+# 打包 / 发布时排除的文件（vsce 使用）
+.vscode/**
+.git/**
+.gitignore
+.npm-cache/**
+.tooling/**
+node_modules/**
+build-vsix.ps1
+logo.png
+**/*.vsix
+*.log
+vsce-out.txt
