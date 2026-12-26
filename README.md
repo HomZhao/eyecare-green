@@ -43,11 +43,11 @@ code --install-extension honhsi.honhsi-green
 # 或在 VSCode 扩展面板搜索 "EyeCare Green"
 ```
 
-也可以使用本地打包好的 `honhsi-green-1.0.0.vsix`：
+也可以使用本地打包好的 `honhsi-green-1.0.1.vsix`：
 
 ```powershell
 # 命令行安装
-code --install-extension .\honhsi-green-1.0.0.vsix --force
+code --install-extension .\honhsi-green-1.0.1.vsix --force
 
 # 或在 VSCode 里：扩展面板 → ... → 从 VSIX 安装
 ```

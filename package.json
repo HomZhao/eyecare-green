@@ -2,7 +2,7 @@
     "name": "honhsi-green",
     "displayName": "EyeCare Green",
     "description": "EyeCare Green 护眼绿：以 #C7EDCC 豆沙绿为底的低亮度护眼主题，针对 Vue / JavaScript / TypeScript / Rust / HTML / CSS / Markdown 调校语法色。Low-glare light theme for long coding sessions.",
-    "version": "1.0.0",
+    "version": "1.0.1",
     "icon": "images/icon.png",
     "publisher": "honhsi",
     "license": "MIT",
