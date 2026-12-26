@@ -1,6 +1,6 @@
 # EyeCare Green 护眼绿
 
-<img src="images/icon.png" width="128" alt="EyeCare Green icon">
+<img src="https://raw.githubusercontent.com/honhsi/honhsi-green/main/images/icon.png" width="128" alt="EyeCare Green icon">
 
 以 `#C7EDCC`（豆沙绿）为底色的浅色主题，整体亮度低、对比柔和，长时间写代码不刺眼。
 语法配色针对 **Vue / JavaScript / TypeScript / Rust / HTML / CSS / Markdown** 调过。
@@ -43,11 +43,11 @@ code --install-extension honhsi.honhsi-green
 # 或在 VSCode 扩展面板搜索 "EyeCare Green"
 ```
 
-也可以使用本地打包好的 `honhsi-green-1.0.1.vsix`：
+也可以使用本地打包好的 `honhsi-green-1.0.2.vsix`：
 
 ```powershell
 # 命令行安装
-code --install-extension .\honhsi-green-1.0.1.vsix --force
+code --install-extension .\honhsi-green-1.0.2.vsix --force
 
 # 或在 VSCode 里：扩展面板 → ... → 从 VSIX 安装
 ```
@@ -96,4 +96,3 @@ npx @vscode/vsce package
 会把 `package.json` + `themes/` + `images/icon.png` + `README.md` + `LICENSE` + `CHANGELOG.md` 打成 `honhsi-green-<版本>.vsix`。
 
 扩展图标由 `logo.png` 生成：`images/icon.png`（128×128，深绿 `#0B6E4F` 圆角底 + 原 logo 的浅绿 `#C7EDCC` 字样）。
-
